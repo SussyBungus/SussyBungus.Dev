@@ -17,18 +17,18 @@ export default function Footer() {
     };
 
     return (
-        <footer className="relative mt-20 border-t border-black/[0.06] bg-white/40 px-6 py-10 backdrop-blur-md">
+        <footer className="relative mt-20 border-t border-black/[0.06] bg-white/40 px-6 py-10 backdrop-blur-md dark:border-white/10 dark:bg-neutral-950/40">
             <div className="mx-auto max-w-6xl">
                 <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
                     {/* Brand */}
                     <div className="flex flex-col items-center gap-1 sm:items-start">
                         <Link
                             href="/"
-                            className="text-xl font-bold tracking-tight text-neutral-900 transition-opacity hover:opacity-75"
+                            className="text-xl font-bold tracking-tight text-neutral-900 transition-opacity hover:opacity-75 dark:text-white"
                         >
                             Sussy Bungus.
                         </Link>
-                        <p className="text-xs text-neutral-500">
+                        <p className="text-xs text-neutral-500 dark:text-neutral-400">
                             Raymond Lin &bull; Student, Developer &amp; Creator
                         </p>
                     </div>
@@ -40,7 +40,7 @@ export default function Footer() {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="GitHub"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md"
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:border-white/20 dark:hover:bg-white/15 dark:hover:text-white"
                         >
                             <FontAwesomeIcon icon={faGithub} />
                         </a>
@@ -50,7 +50,7 @@ export default function Footer() {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Instagram"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md"
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:border-white/20 dark:hover:bg-white/15 dark:hover:text-white"
                         >
                             <FontAwesomeIcon icon={faInstagram} />
                         </a>
@@ -60,7 +60,7 @@ export default function Footer() {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="LinkedIn"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md"
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:border-white/20 dark:hover:bg-white/15 dark:hover:text-white"
                         >
                             <FontAwesomeIcon icon={faLinkedin} />
                         </a>
@@ -70,14 +70,14 @@ export default function Footer() {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="VSCO"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md"
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-black/5 bg-white/70 text-sm text-neutral-700 shadow-xs backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-black/15 hover:bg-white hover:text-black hover:shadow-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:border-white/20 dark:hover:bg-white/15 dark:hover:text-white"
                         >
                             <FontAwesomeIcon icon={faVsco} />
                         </a>
                     </div>
                 </div>
 
-                <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-black/[0.04] pt-6 text-xs text-neutral-400 sm:flex-row">
+                <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-black/[0.04] pt-6 text-xs text-neutral-400 dark:border-white/10 dark:text-neutral-500 sm:flex-row">
                     <p>
                         &copy; 2022 &ndash; {new Date().getFullYear()} Sussy Bungus &bull; Toronto (YYZ)
                     </p>
@@ -85,7 +85,7 @@ export default function Footer() {
                     <button
                         type="button"
                         onClick={scrollToTop}
-                        className="group inline-flex items-center gap-1.5 font-medium text-neutral-600 transition-colors hover:text-neutral-950"
+                        className="group inline-flex items-center gap-1.5 font-medium text-neutral-600 transition-colors hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
                     >
                         <span>Back to top</span>
                         <span className="transition-transform duration-200 group-hover:-translate-y-0.5">

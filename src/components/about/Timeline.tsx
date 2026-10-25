@@ -49,13 +49,13 @@ const lifeTimeline: TimelineItem[] = [
             "Started getting more involved in sports, technology, and creative hobbies.",
     },
     {
-        year: "2023",
+        year: "2024",
         title: "High school",
         description:
             "Started high school and began exploring more interests outside of the classroom.",
     },
     {
-        year: "2024",
+        year: "2025",
         title: "More projects, more sports",
         description:
             "Spent more time coding, playing sports, taking photos, and trying new things.",
@@ -95,7 +95,7 @@ function TimelineColumn({
             <div className="relative">
                 {/* Timeline line */}
                 <div
-                    className="timeline-line absolute bottom-2 left-[5px] top-2 w-px bg-black/10"
+                    className="timeline-line absolute bottom-2 left-[5px] top-2 w-px bg-black/10 dark:bg-white/15"
                     style={{ transformOrigin: "top", transform: "scaleY(0)" }}
                 />
 
@@ -108,23 +108,23 @@ function TimelineColumn({
                         >
                             {/* Dot */}
                             <div
-                                className="timeline-dot absolute left-0 top-2 z-10 h-[11px] w-[11px] scale-0 rounded-full border-2 border-white bg-black ring-1 ring-black/10"
+                                className="timeline-dot absolute left-0 top-2 z-10 h-[11px] w-[11px] scale-0 rounded-full border-2 border-white bg-black ring-1 ring-black/10 dark:border-neutral-900 dark:bg-white dark:ring-white/20"
                             />
 
                             {/* Glass hover card */}
                             <div className="rounded-2xl p-3 transition-all duration-300 group-hover:glass-pill group-hover:shadow-sm -mx-3">
                                 {/* Year pill */}
-                                <span className="inline-block rounded-full bg-black/[0.05] px-2 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40">
+                                <span className="inline-block rounded-full bg-black/[0.05] px-2 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40 dark:bg-white/10 dark:text-neutral-400">
                                     {item.year}
                                 </span>
 
                                 {/* Title */}
-                                <h4 className="mt-2 text-lg font-medium tracking-[-0.02em] transition-transform duration-300 group-hover:translate-x-1">
+                                <h4 className="mt-2 text-lg font-medium tracking-[-0.02em] transition-transform duration-300 group-hover:translate-x-1 dark:text-white">
                                     {item.title}
                                 </h4>
 
                                 {/* Description */}
-                                <p className="mt-1.5 max-w-md text-sm leading-relaxed text-black/50">
+                                <p className="mt-1.5 max-w-md text-sm leading-relaxed text-black/50 dark:text-neutral-400">
                                     {item.description}
                                 </p>
                             </div>
@@ -210,10 +210,10 @@ export default function Timeline() {
                 {/* Section Header */}
                 <div className="mb-14">
                     <SectionBadge number="02" label="Timeline" />
-                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-white">
                         My Journey So Far.
                     </h2>
-                    <p className="mt-2 text-base text-neutral-500">
+                    <p className="mt-2 text-base text-neutral-500 dark:text-neutral-400">
                         Milestones and formative moments across code, academics, and sports.
                     </p>
                 </div>

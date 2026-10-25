@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "motion/react";
 import SectionBadge from "@/components/SectionBadge";
 
@@ -96,23 +97,31 @@ export default function FeaturedProject() {
 
                         {/* Actions */}
                         <div className="mt-10 flex flex-wrap items-center gap-3">
+                            <Link
+                                href="/projects/focusai"
+                                className="group/btn inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-xl dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
+                            >
+                                <span>Case Study Deep Dive</span>
+                                <span className="transition-transform duration-200 group-hover/btn:translate-x-1">
+                                    &rarr;
+                                </span>
+                            </Link>
+
                             <a
                                 href="https://focusai-gray.vercel.app"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group/btn inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-medium text-white shadow-md transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-xl"
+                                className="glass-pill inline-flex items-center gap-1.5 rounded-full px-5 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white dark:text-neutral-200 dark:hover:bg-white/10"
                             >
                                 <span>Launch App</span>
-                                <span className="transition-transform duration-200 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5">
-                                    ↗
-                                </span>
+                                <span>↗</span>
                             </a>
 
                             <a
                                 href="https://github.com/SussyBungus"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="glass-pill inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white"
+                                className="glass-pill inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white dark:text-neutral-200 dark:hover:bg-white/10"
                             >
                                 <span>Source Code</span>
                             </a>

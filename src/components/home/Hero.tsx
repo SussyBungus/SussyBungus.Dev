@@ -140,7 +140,7 @@ export default function Hero() {
                                 transition: { duration: 0.5, ease },
                             },
                         }}
-                        className="mb-6 inline-flex items-center gap-2 self-start rounded-full border border-black/5 bg-white/70 px-3.5 py-1 text-xs font-medium text-neutral-600 shadow-xs backdrop-blur-md"
+                        className="mb-6 inline-flex items-center gap-2 self-start rounded-full border border-black/5 bg-white/70 px-3.5 py-1 text-xs font-medium text-neutral-600 shadow-xs backdrop-blur-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-300"
                     >
                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
                         <span>Available for new projects &bull; YYZ</span>
@@ -204,7 +204,7 @@ export default function Hero() {
                     >
                         <Link
                             href="/projects"
-                            className="group relative inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-medium text-white shadow-[0_10px_25px_-5px_rgba(0,0,0,0.25),inset_0_1px_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.3)]"
+                            className="group relative inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-medium text-white shadow-[0_10px_25px_-5px_rgba(0,0,0,0.25),inset_0_1px_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.3)] dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
                         >
                             <span>Explore Projects</span>
                             <span className="transition-transform duration-200 group-hover:translate-x-1">
@@ -214,10 +214,20 @@ export default function Hero() {
 
                         <Link
                             href="/about"
-                            className="glass-pill rounded-full px-6 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white"
+                            className="glass-pill rounded-full px-6 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white dark:text-neutral-200 dark:hover:bg-white/10"
                         >
                             About Me
                         </Link>
+
+                        <button
+                            type="button"
+                            onClick={() => window.dispatchEvent(new Event("open-resume-modal"))}
+                            className="glass-pill inline-flex cursor-pointer items-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-neutral-700 transition-all duration-300 hover:scale-105 hover:bg-white hover:text-black dark:text-neutral-200 dark:hover:bg-white/10 dark:hover:text-white"
+                            title="View Resume / CV Modal"
+                        >
+                            <span>Resume</span>
+                            <span className="text-xs text-neutral-400">📄</span>
+                        </button>
                     </motion.div>
                 </motion.div>
 

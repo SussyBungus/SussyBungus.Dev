@@ -27,6 +27,17 @@ const awards = [
         title: "DIY4Youth Hackathon — Bronze",
         description: "Study Smart — AI study planner assistant",
     },
+    {
+        year: "2024",
+        title: "Grade 9 - Honour Roll",
+        description: "Awarded for achieving an average of 80% or higher in all subjects.",
+    },
+    {
+        year: "2025",
+        title: "Grade 10 - Honour Roll",
+        description: "Awarded for achieving an average of 80% or higher in all subjects.",
+    },
+
 ];
 
 export default function Background() {
@@ -89,9 +100,9 @@ export default function Background() {
 
                 {/* Section heading */}
                 <div ref={headingRef} className="mb-14">
-                    <SectionBadge number="05" label="Background" />
+                    <SectionBadge number="06" label="Background" />
 
-                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-white">
                         A little more about my background.
                     </h2>
                 </div>
@@ -102,11 +113,11 @@ export default function Background() {
                     {/* Education */}
                     <div ref={eduRef}>
                         <div className="mb-8 flex items-center gap-3">
-                            <span className="glass-pill rounded-full px-2.5 py-0.5 text-xs font-medium tracking-[0.2em] text-black/50">
+                            <span className="glass-pill rounded-full px-2.5 py-0.5 text-xs font-medium tracking-[0.2em] text-black/50 dark:text-neutral-400">
                                 01
                             </span>
 
-                            <h3 className="text-sm font-semibold uppercase tracking-[0.15em]">
+                            <h3 className="text-sm font-semibold uppercase tracking-[0.15em] dark:text-white">
                                 Education
                             </h3>
                         </div>
@@ -115,18 +126,18 @@ export default function Background() {
                             {education.map((item, index) => (
                                 <div
                                     key={item.title}
-                                    className="glass-panel group cursor-default rounded-2xl p-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
+                                    className="glass-panel group cursor-default rounded-2xl p-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md dark:border-white/10"
                                     style={{ animationDelay: `${index * 80}ms` }}
                                 >
-                                    <span className="inline-block rounded-full bg-black/[0.06] px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40">
+                                    <span className="inline-block rounded-full bg-black/[0.06] px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40 dark:bg-white/10 dark:text-neutral-400">
                                         {item.year}
                                     </span>
 
-                                    <h4 className="mt-3 text-base font-medium tracking-[-0.02em] transition-opacity duration-300 group-hover:opacity-70">
+                                    <h4 className="mt-3 text-base font-medium tracking-[-0.02em] transition-opacity duration-300 group-hover:opacity-70 dark:text-white">
                                         {item.title}
                                     </h4>
 
-                                    <p className="mt-1 text-sm text-black/45">
+                                    <p className="mt-1 text-sm text-black/45 dark:text-neutral-400">
                                         {item.description}
                                     </p>
                                 </div>
@@ -137,11 +148,11 @@ export default function Background() {
                     {/* Awards */}
                     <div ref={awardsRef}>
                         <div className="mb-8 flex items-center gap-3">
-                            <span className="glass-pill rounded-full px-2.5 py-0.5 text-xs font-medium tracking-[0.2em] text-black/50">
+                            <span className="glass-pill rounded-full px-2.5 py-0.5 text-xs font-medium tracking-[0.2em] text-black/50 dark:text-neutral-400">
                                 02
                             </span>
 
-                            <h3 className="text-sm font-semibold uppercase tracking-[0.15em]">
+                            <h3 className="text-sm font-semibold uppercase tracking-[0.15em] dark:text-white">
                                 Awards
                             </h3>
                         </div>
@@ -150,18 +161,18 @@ export default function Background() {
                             {awards.map((item, index) => (
                                 <div
                                     key={item.title}
-                                    className="glass-panel group cursor-default rounded-2xl p-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
+                                    className="glass-panel group cursor-default rounded-2xl p-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md dark:border-white/10"
                                     style={{ animationDelay: `${index * 80}ms` }}
                                 >
-                                    <span className="inline-block rounded-full bg-black/[0.06] px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40">
+                                    <span className="inline-block rounded-full bg-black/[0.06] px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-black/40 dark:bg-white/10 dark:text-neutral-400">
                                         {item.year}
                                     </span>
 
-                                    <h4 className="mt-3 text-base font-medium tracking-[-0.02em]">
+                                    <h4 className="mt-3 text-base font-medium tracking-[-0.02em] dark:text-white">
                                         {item.title}
                                     </h4>
 
-                                    <p className="mt-1 text-sm text-black/45">
+                                    <p className="mt-1 text-sm text-black/45 dark:text-neutral-400">
                                         {item.description}
                                     </p>
                                 </div>

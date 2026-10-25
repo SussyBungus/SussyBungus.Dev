@@ -110,11 +110,11 @@ export default function SetupPage() {
                 >
                     <SectionBadge number="Workspace" label="Setup & Gear" />
 
-                    <h1 className="mt-5 text-4xl font-extrabold tracking-[-0.04em] text-neutral-950 sm:text-5xl lg:text-6xl">
+                    <h1 className="mt-5 text-4xl font-extrabold tracking-[-0.04em] text-neutral-950 sm:text-5xl lg:text-6xl dark:text-white">
                         Tools, Gear &amp; Workspace.
                     </h1>
 
-                    <p className="mt-4 max-w-2xl text-lg leading-relaxed text-neutral-600">
+                    <p className="mt-4 max-w-2xl text-lg leading-relaxed text-neutral-600 dark:text-neutral-300">
                         A curated breakdown of the hardware, software, developer environment, and creative tools I use on a daily basis.
                     </p>
                 </motion.div>
@@ -134,10 +134,10 @@ export default function SetupPage() {
                             }}
                         >
                             <div className="mb-6">
-                                <h2 className="text-2xl font-bold tracking-tight text-neutral-900">
+                                <h2 className="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white">
                                     {category.title}
                                 </h2>
-                                <p className="text-sm text-neutral-500 mt-1">
+                                <p className="text-sm text-neutral-500 mt-1 dark:text-neutral-400">
                                     {category.description}
                                 </p>
                             </div>
@@ -146,22 +146,22 @@ export default function SetupPage() {
                                 {category.items.map((item) => (
                                     <div
                                         key={item.name}
-                                        className="glass-panel group flex flex-col justify-between rounded-3xl p-5.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                                        className="glass-panel group flex flex-col justify-between rounded-3xl p-5.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-white/10"
                                     >
                                         <div>
-                                            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-black/5 bg-black/[0.03] text-xl shadow-xs transition-transform duration-300 group-hover:scale-110">
+                                            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-black/5 bg-black/[0.03] text-xl shadow-xs transition-transform duration-300 group-hover:scale-110 dark:border-white/10 dark:bg-white/5">
                                                 {item.icon}
                                             </div>
 
-                                            <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.16em] text-neutral-400">
+                                            <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.16em] text-neutral-400 dark:text-neutral-500">
                                                 {item.role}
                                             </p>
 
-                                            <h3 className="mt-1 text-base font-bold tracking-tight text-neutral-900">
+                                            <h3 className="mt-1 text-base font-bold tracking-tight text-neutral-900 dark:text-white">
                                                 {item.name}
                                             </h3>
 
-                                            <p className="mt-2 text-xs leading-relaxed text-neutral-600">
+                                            <p className="mt-2 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
                                                 {item.detail}
                                             </p>
                                         </div>
@@ -177,20 +177,20 @@ export default function SetupPage() {
                     initial={{ opacity: 0, y: 25 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="glass-panel mt-20 flex flex-col items-center justify-between gap-6 rounded-[2.5rem] p-8 text-center sm:flex-row sm:text-left sm:p-10"
+                    className="glass-panel mt-20 flex flex-col items-center justify-between gap-6 rounded-[2.5rem] p-8 text-center sm:flex-row sm:text-left sm:p-10 dark:border-white/10"
                 >
                     <div>
-                        <h3 className="text-xl font-bold text-neutral-900">
+                        <h3 className="text-xl font-bold text-neutral-900 dark:text-white">
                             Have questions or setup recommendations?
                         </h3>
-                        <p className="mt-1 text-sm text-neutral-600">
+                        <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-300">
                             Always interested in discovering new developer tools and camera gear.
                         </p>
                     </div>
 
                     <Link
                         href="/contact"
-                        className="glass-pill inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium text-neutral-900 transition-all duration-300 hover:scale-105 hover:bg-white"
+                        className="glass-pill inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium text-neutral-900 transition-all duration-300 hover:scale-105 hover:bg-white dark:text-neutral-200 dark:hover:bg-white/10"
                     >
                         <span>Get In Touch</span>
                         <span>&rarr;</span>

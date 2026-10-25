@@ -63,10 +63,10 @@ export default function SelectedWork() {
                 >
                     <SectionBadge number="02" label="Selected Frames" />
 
-                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-white">
                         A Few of My Favorites.
                     </h2>
-                    <p className="mt-2 text-base text-neutral-500">
+                    <p className="mt-2 text-base text-neutral-500 dark:text-neutral-400">
                         Moments captured in natural lighting across travel and everyday exploration. Click any frame to inspect camera telemetry.
                     </p>
                 </motion.div>
@@ -129,13 +129,13 @@ export default function SelectedWork() {
                             {/* Info */}
                             <div className="mt-4 px-2">
                                 <div className="flex items-center gap-3">
-                                    <h3 className="text-sm font-bold text-neutral-900 group-hover:text-black">
+                                    <h3 className="text-sm font-bold text-neutral-900 group-hover:text-black dark:text-white dark:group-hover:text-white">
                                         {photo.title}
                                     </h3>
-                                    <div className="h-px flex-1 bg-black/[0.08]" />
+                                    <div className="h-px flex-1 bg-black/[0.08] dark:bg-white/10" />
                                 </div>
 
-                                <div className="mt-1.5 flex items-center justify-between text-xs text-neutral-500 font-medium">
+                                <div className="mt-1.5 flex items-center justify-between text-xs text-neutral-500 font-medium dark:text-neutral-400">
                                     <span>{photo.location}</span>
                                     <span>{photo.year}</span>
                                 </div>

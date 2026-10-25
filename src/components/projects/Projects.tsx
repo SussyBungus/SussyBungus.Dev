@@ -10,7 +10,19 @@ import SectionBadge from "@/components/SectionBadge";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const projects = [
+interface ProjectItem {
+    number: string;
+    title: string;
+    category: string;
+    description: string;
+    image: string;
+    technologies: string[];
+    link: string;
+    isExternal: boolean;
+    caseStudySlug?: string;
+}
+
+const projects: ProjectItem[] = [
     {
         number: "02",
         title: "Study Smart AI",
@@ -21,6 +33,7 @@ const projects = [
         technologies: ["Python", "GPT-4", "FastAPI"],
         link: "https://github.com/SussyBungus",
         isExternal: true,
+        caseStudySlug: "study-smart",
     },
     {
         number: "03",
@@ -32,6 +45,7 @@ const projects = [
         technologies: ["Next.js", "TypeScript", "Tailwind"],
         link: "https://github.com/SussyBungus",
         isExternal: true,
+        caseStudySlug: "life-os",
     },
     {
         number: "04",
@@ -43,6 +57,7 @@ const projects = [
         technologies: ["Next.js", "GSAP", "React 19"],
         link: "https://github.com/SussyBungus",
         isExternal: true,
+        caseStudySlug: "portfolio",
     },
     {
         number: "05",
@@ -115,10 +130,10 @@ export default function OtherProjects() {
                 <div className="mb-12">
                     <SectionBadge number="03" label="All Projects" />
 
-                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+                    <h2 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-white">
                         More Things I&apos;ve Built
                     </h2>
-                    <p className="mt-2 text-base text-neutral-500">
+                    <p className="mt-2 text-base text-neutral-500 dark:text-neutral-400">
                         A curated archive of tools, applications, and experiments.
                     </p>
                 </div>
@@ -131,7 +146,7 @@ export default function OtherProjects() {
                     {projects.map((project) => (
                         <div
                             key={project.number}
-                            className="project-card glass-panel group flex flex-col justify-between overflow-hidden rounded-[2rem] p-5 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+                            className="project-card glass-panel group flex flex-col justify-between overflow-hidden rounded-[2rem] p-5 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl dark:border-white/10"
                         >
                             <div>
                                 {/* Project Thumbnail Preview with specular glare */}
@@ -153,50 +168,66 @@ export default function OtherProjects() {
 
                                 {/* Header */}
                                 <div className="mt-5">
-                                    <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-neutral-400">
+                                    <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-neutral-400 dark:text-neutral-500">
                                         {project.category}
                                     </span>
-                                    <h3 className="mt-1 text-xl font-bold tracking-tight text-neutral-900 group-hover:text-black">
+                                    <h3 className="mt-1 text-xl font-bold tracking-tight text-neutral-900 group-hover:text-black dark:text-white dark:group-hover:text-white">
                                         {project.title}
                                     </h3>
-                                    <p className="mt-2 text-xs leading-relaxed text-neutral-600 line-clamp-3">
+                                    <p className="mt-2 text-xs leading-relaxed text-neutral-600 line-clamp-3 dark:text-neutral-400">
                                         {project.description}
                                     </p>
                                 </div>
                             </div>
 
                             {/* Footer & Badges */}
-                            <div className="mt-6 border-t border-black/[0.06] pt-4">
+                            <div className="mt-6 border-t border-black/[0.06] pt-4 dark:border-white/[0.08]">
                                 <div className="flex flex-wrap gap-1.5 mb-4">
                                     {project.technologies.map((tech) => (
                                         <span
                                             key={tech}
-                                            className="rounded-full border border-black/5 bg-black/[0.03] px-2.5 py-0.5 text-[10px] font-medium text-neutral-600"
+                                            className="rounded-full border border-black/5 bg-black/[0.03] px-2.5 py-0.5 text-[10px] font-medium text-neutral-600 dark:border-white/10 dark:bg-white/5 dark:text-neutral-400"
                                         >
                                             {tech}
                                         </span>
                                     ))}
                                 </div>
 
-                                {project.isExternal ? (
-                                    <a
-                                        href={project.link}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-900 transition-colors hover:text-black group-hover:underline underline-offset-4"
-                                    >
-                                        <span>View Code &amp; Demo</span>
-                                        <span>&rarr;</span>
-                                    </a>
-                                ) : (
-                                    <Link
-                                        href={project.link}
-                                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-900 transition-colors hover:text-black group-hover:underline underline-offset-4"
-                                    >
-                                        <span>Explore Gallery</span>
-                                        <span>&rarr;</span>
-                                    </Link>
-                                )}
+                                <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                                    {project.caseStudySlug ? (
+                                        <Link
+                                            href={`/projects/${project.caseStudySlug}`}
+                                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-600 transition-colors hover:text-emerald-700 dark:text-emerald-400 dark:hover:text-emerald-300"
+                                        >
+                                            <span>Case Study</span>
+                                            <span>&rarr;</span>
+                                        </Link>
+                                    ) : (
+                                        <span className="text-[10px] font-mono text-neutral-400">
+                                            Archive
+                                        </span>
+                                    )}
+
+                                    {project.isExternal ? (
+                                        <a
+                                            href={project.link}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-1 text-xs font-semibold text-neutral-700 transition-colors hover:text-black dark:text-neutral-300 dark:hover:text-white"
+                                        >
+                                            <span>Code / Demo</span>
+                                            <span>↗</span>
+                                        </a>
+                                    ) : (
+                                        <Link
+                                            href={project.link}
+                                            className="inline-flex items-center gap-1 text-xs font-semibold text-neutral-700 transition-colors hover:text-black dark:text-neutral-300 dark:hover:text-white"
+                                        >
+                                            <span>Explore</span>
+                                            <span>&rarr;</span>
+                                        </Link>
+                                    )}
+                                </div>
                             </div>
                         </div>
                     ))}
