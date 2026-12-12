@@ -57,6 +57,7 @@ export default function About() {
 
     return (
         <section
+            id="about"
             ref={sectionRef}
             className="relative w-full overflow-hidden px-6 py-28"
         >
