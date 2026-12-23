@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CommandPalette from "@/components/CommandPalette";
 import ResumeModal from "@/components/ResumeModal";
+import FestiveOverlay from "@/components/FestiveOverlay";
 
 export default function SiteLayout({
   children,
@@ -10,6 +11,7 @@ export default function SiteLayout({
 }>) {
   return (
     <>
+      <FestiveOverlay />
       <Navbar />
       <CommandPalette />
       <ResumeModal />

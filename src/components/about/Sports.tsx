@@ -52,13 +52,13 @@ const sports: Sport[] = [
         season: "Fall Season",
         icon: FaVolleyballBall,
         accentColor: "from-amber-500/20 to-orange-600/10",
-        headline: "Varsity Team Play & Offensive Rotation",
+        headline: "Libero & Left Side Two-Way Play",
         description:
-            "High-energy team collaboration and court communication. Timing explosive approach jumps for outside hits, aggressive serving, and transitioning quickly between floor defense and offensive spikes.",
-        highlights: ["Team Offense", "Approach Spikes", "Rotational Defense"],
+            "High-energy team collaboration across both back-row defense and outside offense. Reading hard-driven spikes for clean serve-receive digs as Libero while timing explosive Left Side hits.",
+        highlights: ["Libero Defense", "Left Side Offense", "Serve Receive & Digs"],
         stats: [
-            { label: "Position", value: "Outside / Spiker" },
-            { label: "Core Metric", value: "Team Chemistry" },
+            { label: "Positions", value: "Libero / Left Side" },
+            { label: "Core Metric", value: "Serve Receive & Spikes" },
         ],
     },
     {
@@ -80,17 +80,17 @@ const sports: Sport[] = [
     {
         id: "track",
         name: "Track & Field",
-        category: "Speed & Sprint Mechanics",
+        category: "Speed & Endurance",
         season: "Spring Track",
         icon: FaRunning,
         accentColor: "from-emerald-500/20 to-teal-600/10",
-        headline: "Explosive Sprint Acceleration & Relays",
+        headline: "Sprinter & Mid-Distance Racing",
         description:
-            "Honing block start power, acceleration angles, top-end sprint velocity, and smooth high-speed baton passes in competitive 4x100m relay heats.",
-        highlights: ["Sprint Acceleration", "Baton Hand-offs", "Max Velocity Phase"],
+            "Combining explosive top-end velocity in short sprints with sustained lactate threshold and strategic kick pacing across mid-distance track events and relay legs.",
+        highlights: ["Sprinter", "Mid-Distance", "4x100m & 4x400m Relays"],
         stats: [
-            { label: "Events", value: "Sprints & Relays" },
-            { label: "Key Focus", value: "Drive Mechanics" },
+            { label: "Events", value: "Sprints & Mid-Distance" },
+            { label: "Key Focus", value: "Speed & Pacing" },
         ],
     },
     {
@@ -116,13 +116,13 @@ const sports: Sport[] = [
         season: "Spring / Summer",
         icon: GiTennisRacket,
         accentColor: "from-lime-500/20 to-emerald-600/10",
-        headline: "Baseline Topspin & Match Strategy",
+        headline: "Singles & Doubles Match Play",
         description:
-            "Tactical point construction and high-pressure shot execution. Driving heavy topspin forehands from deep baseline positions, placing slice serves, and staying composed through deciding deuces.",
-        highlights: ["Topspin Baseline", "Serve Placement", "Clutch Points"],
+            "Tactical point construction across solo baseline battles and fast-paced doubles net coordination. Driving heavy topspin groundstrokes, sharp volleys, and clutch serves.",
+        highlights: ["Singles & Doubles", "Baseline & Net Play", "Clutch Points"],
         stats: [
-            { label: "Style", value: "Aggressive Baseliner" },
-            { label: "Focus", value: "Mental Composure" },
+            { label: "Discipline", value: "Singles & Doubles" },
+            { label: "Focus", value: "Court Strategy" },
         ],
     },
 ];

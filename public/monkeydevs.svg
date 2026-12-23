@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="md-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090a0f" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="md-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#md-bg)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="190" cy="120" r="170" fill="#10b981" opacity="0.16" />
+  <circle cx="640" cy="390" r="190" fill="#38bdf8" opacity="0.15" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="200" y1="0" x2="200" y2="500" />
+    <line x1="400" y1="0" x2="400" y2="500" />
+    <line x1="600" y1="0" x2="600" y2="500" />
+  </g>
+
+  <!-- Browser Window -->
+  <rect x="85" y="58" width="630" height="384" rx="24" fill="#0f131d" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <!-- Window Header -->
+  <rect x="85" y="58" width="630" height="44" rx="24" fill="#161b26" />
+  <circle cx="118" cy="80" r="5.5" fill="#ef4444" />
+  <circle cx="137" cy="80" r="5.5" fill="#f59e0b" />
+  <circle cx="156" cy="80" r="5.5" fill="#10b981" />
+
+  <!-- URL Pill -->
+  <rect x="250" y="69" width="300" height="22" rx="11" fill="#0b0e16" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="400" y="84" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" text-anchor="middle">http://monkeydevs.com/</text>
+
+  <!-- Hero Inside Window -->
+  <rect x="130" y="132" width="126" height="24" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35" />
+  <circle cx="146" cy="144" r="3.5" fill="#34d399" />
+  <text x="158" y="148" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" font-weight="600">WEB STUDIO</text>
+
+  <text x="130" y="205" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">Monkey Devs.</text>
+  <text x="130" y="236" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15">Modern full-stack engineering, creative design systems &amp; scalable digital builds.</text>
+
+  <!-- Code Terminal Card on Right -->
+  <rect x="445" y="266" width="228" height="136" rx="16" fill="#141925" stroke="#ffffff" stroke-opacity="0.1" />
+  <text x="466" y="294" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11">const studio = {</text>
+  <text x="480" y="316" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">name: &quot;Monkey Devs&quot;,</text>
+  <text x="480" y="338" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">ship: &quot;fast &amp; clean&quot;,</text>
+  <text x="480" y="360" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">status: &quot;live&quot;</text>
+  <text x="466" y="382" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11">};</text>
+
+  <!-- Feature Cards on Left -->
+  <rect x="130" y="266" width="290" height="60" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+  <rect x="148" y="283" width="26" height="26" rx="8" fill="url(#md-accent)" opacity="0.9" />
+  <text x="188" y="295" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="13" font-weight="700">Custom Web Applications</text>
+  <text x="188" y="312" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Next.js &bull; TypeScript &bull; Edge APIs</text>
+
+  <rect x="130" y="342" width="290" height="60" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+  <rect x="148" y="359" width="26" height="26" rx="8" fill="#6366f1" opacity="0.85" />
+  <text x="188" y="371" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="13" font-weight="700">Design &amp; Motion Systems</text>
+  <text x="188" y="388" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Tailwind CSS &bull; GSAP &bull; Glass UI</text>
+</svg>

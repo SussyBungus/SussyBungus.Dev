@@ -21,7 +21,25 @@ const education = [
     },
 ];
 
-const awards = [
+interface AwardItem {
+    year: string;
+    title: string;
+    description: string;
+    scores?: { exam: string; score: number }[];
+}
+
+const awards: AwardItem[] = [
+    {
+        year: "AP Scholar",
+        title: "College Board AP Examinations (4 Exams)",
+        description: "Completed four Advanced Placement exams across mathematics, computing, and social sciences.",
+        scores: [
+            { exam: "AP Computer Science Principles", score: 5 },
+            { exam: "AP Calculus AB", score: 4 },
+            { exam: "AP Psychology", score: 4 },
+            { exam: "AP Statistics", score: 4 },
+        ],
+    },
     {
         year: "2023",
         title: "DIY4Youth Hackathon — Bronze",
@@ -37,7 +55,6 @@ const awards = [
         title: "Grade 10 - Honour Roll",
         description: "Awarded for achieving an average of 80% or higher in all subjects.",
     },
-
 ];
 
 export default function Background() {
@@ -175,6 +192,30 @@ export default function Background() {
                                     <p className="mt-1 text-sm text-black/45 dark:text-neutral-400">
                                         {item.description}
                                     </p>
+
+                                    {item.scores && (
+                                        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                                            {item.scores.map((ap) => (
+                                                <div
+                                                    key={ap.exam}
+                                                    className="glass-pill flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-xs"
+                                                >
+                                                    <span className="font-medium text-neutral-700 dark:text-neutral-200">
+                                                        {ap.exam}
+                                                    </span>
+                                                    <span
+                                                        className={`shrink-0 rounded-full px-2 py-0.5 font-mono text-[11px] font-bold ${
+                                                            ap.score === 5
+                                                                ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                                                                : "bg-sky-500/15 text-sky-700 dark:text-sky-300"
+                                                        }`}
+                                                    >
+                                                        {ap.score}/5
+                                                    </span>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    )}
                                 </div>
                             ))}
                         </div>

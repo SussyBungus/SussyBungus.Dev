@@ -8,11 +8,23 @@ import {
     faLinkedin,
     faVsco,
 } from "@fortawesome/free-brands-svg-icons";
+import { useFestiveTheme } from "@/components/FestiveOverlay";
+import { setFestiveMode } from "@/lib/festiveTheme";
 
 export default function Footer() {
+    const { mode, theme } = useFestiveTheme();
+
     const scrollToTop = () => {
         if (typeof window !== "undefined") {
             window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    };
+
+    const toggleFestive = () => {
+        if (mode === "none") {
+            setFestiveMode("auto");
+        } else {
+            setFestiveMode("none");
         }
     };
 
@@ -78,14 +90,25 @@ export default function Footer() {
                 </div>
 
                 <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-black/[0.04] pt-6 text-xs text-neutral-400 dark:border-white/10 dark:text-neutral-500 sm:flex-row">
-                    <p>
-                        &copy; 2022 &ndash; {new Date().getFullYear()} Sussy Bungus &bull; Toronto (YYZ)
-                    </p>
+                    <div className="flex flex-wrap items-center justify-center gap-3">
+                        <p>
+                            &copy; 2022 &ndash; {new Date().getFullYear()} Sussy Bungus &bull; Toronto (YYZ)
+                        </p>
+
+                        <button
+                            type="button"
+                            onClick={toggleFestive}
+                            className="glass-pill inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[10px] font-medium text-neutral-600 transition-colors hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
+                            title="Toggle seasonal festive atmosphere (more presets in Cmd+K)"
+                        >
+                            <span>{theme.id !== "none" ? theme.badgeLabel : "✨ Seasonal FX: Off"}</span>
+                        </button>
+                    </div>
 
                     <button
                         type="button"
                         onClick={scrollToTop}
-                        className="group inline-flex items-center gap-1.5 font-medium text-neutral-600 transition-colors hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
+                        className="group inline-flex cursor-pointer items-center gap-1.5 font-medium text-neutral-600 transition-colors hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
                     >
                         <span>Back to top</span>
                         <span className="transition-transform duration-200 group-hover:-translate-y-0.5">

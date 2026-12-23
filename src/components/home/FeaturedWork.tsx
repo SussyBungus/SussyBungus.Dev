@@ -9,8 +9,8 @@ import { projectsData } from "@/data/projectsData";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function FeaturedWork() {
-    const flagship = [projectsData.focusai, projectsData["study-smart"]];
-    const compact = [projectsData["life-os"], projectsData.portfolio];
+    const flagship = [projectsData["monkey-devs"], projectsData["study-smart"]];
+    const compact = [projectsData.focusai, projectsData["life-os"]];
 
     return (
         <section id="work" className="relative w-full px-6 py-24 sm:py-28">

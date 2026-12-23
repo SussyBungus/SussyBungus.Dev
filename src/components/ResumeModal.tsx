@@ -44,11 +44,11 @@ GitHub: https://github.com/SussyBungus • Portfolio: https://sussybungusdev.ver
 SUMMARY
 High school software developer and creative builder specializing in Next.js, TypeScript, Python, and AI applications. Proven track record building functional web tools, hackathon award-winning platforms, and high-performance digital experiences.
 
-EDUCATION
-Sir John A. Macdonald Collegiate Institute — Toronto, ON
-Grade 10 Student | 2024 – Present
-• Grade 9 Honour Roll (80%+ academic average)
-• Grade 10 Honour Roll (80%+ academic average)
+EDUCATION & AP EXAMINATIONS
+Sir John A. Macdonald Collegiate Institute — Toronto, ON | 2024 – Present
+• Grade 9 & Grade 10 Honour Roll (80%+ academic average)
+• AP Computer Science Principles: 5/5
+• AP Calculus AB: 4/5 | AP Psychology: 4/5 | AP Statistics: 4/5
 
 TECHNICAL SKILLS
 • Languages: TypeScript, JavaScript, Python, HTML5, CSS3, SQL
@@ -56,14 +56,13 @@ TECHNICAL SKILLS
 • Creative & Productivity: Git, GitHub, Adobe Lightroom, Canon EOS R50 Photography, Figma
 
 PROJECTS & HACKATHONS
+• Monkey Devs (http://monkeydevs.com/): Web engineering studio crafting custom Next.js applications and design systems.
 • FocusAI: AI study and task scheduling platform with adaptive milestones and Pomodoro workflows.
 • Study Smart AI: Bronze Medal @ DIY4Youth Hackathon 2023. Algorithmic spaced-repetition exam planner built with Python and FastAPI.
 • SussyBungus.Dev: Modern glassmorphic portfolio engineered with Next.js 16, custom audio synthesis, and GSAP.
-• Life OS: Unified daily habit tracking, quick capture, and sprint workspace.
 
 ATHLETICS & LEADERSHIP
-High School Athletics: Badminton, Volleyball, Ice Hockey, Track & Field, Cross Country, Tennis.
-Demonstrated discipline, teamwork, and stamina across regional TDSB tournament circuits.`;
+High School Athletics: Badminton (Singles & Doubles), Volleyball (Libero & Left Side), Ice Hockey (Winger / Forward), Track & Field (Sprinter & Mid-Distance), Cross Country (5K), Tennis (Singles & Doubles).`;
 
         navigator.clipboard.writeText(resumeText);
         setCopied(true);
@@ -195,22 +194,48 @@ Demonstrated discipline, teamwork, and stamina across regional TDSB tournament c
                                     </div>
                                 </div>
 
-                                {/* Awards & Hackathons */}
+                                {/* Awards, APs & Hackathons */}
                                 <div className="space-y-3">
                                     <div className="flex items-center gap-2 text-neutral-900 dark:text-white">
                                         <FaTrophy className="text-amber-500" />
-                                        <h3 className="font-bold tracking-tight">Hackathons & Honors</h3>
+                                        <h3 className="font-bold tracking-tight">Honors &amp; AP Exams</h3>
                                     </div>
-                                    <div className="rounded-2xl border border-black/5 bg-white/50 p-4 shadow-2xs dark:border-white/5 dark:bg-white/[0.03]">
-                                        <div className="flex items-center justify-between text-xs">
-                                            <span className="font-semibold text-neutral-900 dark:text-white">
-                                                DIY4Youth Hackathon — Bronze Medal
-                                            </span>
-                                            <span className="font-mono text-neutral-400">2023</span>
+                                    <div className="space-y-2.5 rounded-2xl border border-black/5 bg-white/50 p-4 shadow-2xs dark:border-white/5 dark:bg-white/[0.03]">
+                                        <div>
+                                            <div className="flex items-center justify-between text-xs">
+                                                <span className="font-semibold text-neutral-900 dark:text-white">
+                                                    AP Examinations (4 Exams)
+                                                </span>
+                                                <span className="font-mono text-emerald-600 dark:text-emerald-400">
+                                                    College Board
+                                                </span>
+                                            </div>
+                                            <div className="mt-2 flex flex-wrap gap-1.5">
+                                                <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                                                    CS Principles: 5
+                                                </span>
+                                                <span className="rounded-full bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-sky-700 dark:text-sky-300">
+                                                    Calc AB: 4
+                                                </span>
+                                                <span className="rounded-full bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-sky-700 dark:text-sky-300">
+                                                    Psychology: 4
+                                                </span>
+                                                <span className="rounded-full bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-sky-700 dark:text-sky-300">
+                                                    Statistics: 4
+                                                </span>
+                                            </div>
                                         </div>
-                                        <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-                                            Created Study Smart AI — an algorithmic study scheduling assistant powered by Python & FastAPI.
-                                        </p>
+                                        <div className="border-t border-black/5 pt-2.5 dark:border-white/5">
+                                            <div className="flex items-center justify-between text-xs">
+                                                <span className="font-semibold text-neutral-900 dark:text-white">
+                                                    DIY4Youth Hackathon — Bronze Medal
+                                                </span>
+                                                <span className="font-mono text-neutral-400">2023</span>
+                                            </div>
+                                            <p className="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
+                                                Study Smart AI &bull; Lead studio at Monkey Devs (monkeydevs.com).
+                                            </p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -258,11 +283,11 @@ Demonstrated discipline, teamwork, and stamina across regional TDSB tournament c
                                 <div className="flex flex-wrap gap-2 rounded-2xl border border-black/5 bg-white/50 p-4 dark:border-white/5 dark:bg-white/[0.03]">
                                     {[
                                         "🏸 Badminton (Singles & Doubles)",
-                                        "🏐 Volleyball (Varsity Squad)",
+                                        "🏐 Volleyball (Libero & Left Side)",
                                         "🏒 Ice Hockey (Winger / Forward)",
-                                        "🏃 Track & Field (Sprints / Relays)",
+                                        "🏃 Track & Field (Sprinter & Mid-Distance)",
                                         "🌲 Cross Country (5K Endurance)",
-                                        "🎾 Tennis (Baseline & Tournament)",
+                                        "🎾 Tennis (Singles & Doubles)",
                                     ].map((sport) => (
                                         <span
                                             key={sport}

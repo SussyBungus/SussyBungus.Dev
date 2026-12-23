@@ -32,13 +32,13 @@ export default function FeaturedProject() {
                         duration: 0.7,
                         ease: "easeOut",
                     }}
-                    className="glass-panel group relative grid overflow-hidden rounded-[2.5rem] shadow-xl md:grid-cols-[1.15fr_0.85fr]"
+                    className="glass-panel group relative grid overflow-hidden rounded-[2.5rem] shadow-xl md:grid-cols-[1.15fr_0.85fr] dark:border-white/10"
                 >
                     {/* Image Container with specular shine */}
-                    <div className="relative min-h-[300px] overflow-hidden bg-neutral-900 sm:min-h-[380px] md:min-h-[460px]">
+                    <div className="relative min-h-[300px] overflow-hidden bg-neutral-950 sm:min-h-[380px] md:min-h-[460px]">
                         <Image
-                            src="/focusai.png"
-                            alt="FocusAI project platform"
+                            src="/monkeydevs.svg"
+                            alt="Monkey Devs web studio platform"
                             fill
                             priority
                             sizes="(max-width: 768px) 100vw, 60vw"
@@ -62,18 +62,18 @@ export default function FeaturedProject() {
                                 <span className="font-mono text-xs font-semibold text-neutral-400">
                                     01
                                 </span>
-                                <div className="h-px w-8 bg-neutral-200" />
-                                <span className="text-xs font-semibold uppercase tracking-wider text-neutral-500">
-                                    AI &bull; Productivity
+                                <div className="h-px w-8 bg-neutral-200 dark:bg-white/15" />
+                                <span className="text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+                                    Web Studio &bull; Engineering
                                 </span>
                             </div>
 
-                            <h2 className="mt-5 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
-                                FocusAI
+                            <h2 className="mt-5 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-white">
+                                Monkey Devs
                             </h2>
 
-                            <p className="mt-4 text-base leading-relaxed text-neutral-600">
-                                An intelligent productivity assistant engineered to help students organize course assignments, forecast upcoming deadlines, and break study sessions into manageable milestones.
+                            <p className="mt-4 text-base leading-relaxed text-neutral-600 dark:text-neutral-300">
+                                A creative developer collective and web engineering studio building fast, modern websites, custom full-stack applications, and high-craft digital experiences.
                             </p>
 
                             {/* Tech Stack Chips */}
@@ -81,13 +81,13 @@ export default function FeaturedProject() {
                                 {[
                                     "Next.js",
                                     "TypeScript",
-                                    "Supabase",
                                     "Tailwind CSS",
-                                    "OpenAI API",
+                                    "GSAP",
+                                    "Supabase",
                                 ].map((tech) => (
                                     <span
                                         key={tech}
-                                        className="glass-pill rounded-full px-3 py-1 text-xs font-medium text-neutral-700 shadow-2xs"
+                                        className="glass-pill rounded-full px-3 py-1 text-xs font-medium text-neutral-700 shadow-2xs dark:text-neutral-200"
                                     >
                                         {tech}
                                     </span>
@@ -97,25 +97,25 @@ export default function FeaturedProject() {
 
                         {/* Actions */}
                         <div className="mt-10 flex flex-wrap items-center gap-3">
-                            <Link
-                                href="/projects/focusai"
-                                className="group/btn inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-xl dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
-                            >
-                                <span>Case Study Deep Dive</span>
-                                <span className="transition-transform duration-200 group-hover/btn:translate-x-1">
-                                    &rarr;
-                                </span>
-                            </Link>
-
                             <a
-                                href="https://focusai-gray.vercel.app"
+                                href="http://monkeydevs.com/"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                className="group/btn inline-flex items-center gap-2 rounded-full bg-neutral-950 px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:scale-105 hover:bg-neutral-900 hover:shadow-xl dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
+                            >
+                                <span>Visit Live Site</span>
+                                <span className="transition-transform duration-200 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5">
+                                    ↗
+                                </span>
+                            </a>
+
+                            <Link
+                                href="/projects/monkey-devs"
                                 className="glass-pill inline-flex items-center gap-1.5 rounded-full px-5 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:scale-105 hover:bg-white dark:text-neutral-200 dark:hover:bg-white/10"
                             >
-                                <span>Launch App</span>
-                                <span>↗</span>
-                            </a>
+                                <span>Case Study</span>
+                                <span>&rarr;</span>
+                            </Link>
 
                             <a
                                 href="https://github.com/SussyBungus"

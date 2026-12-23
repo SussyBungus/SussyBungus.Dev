@@ -17,7 +17,10 @@ import {
     FaPenNib,
     FaFileAlt,
     FaMoon,
+    FaSnowflake,
+    FaMagic,
 } from "react-icons/fa";
+import { FESTIVE_THEMES, FestiveMode, setFestiveMode } from "@/lib/festiveTheme";
 
 interface CommandItem {
     id: string;
@@ -25,7 +28,7 @@ interface CommandItem {
     subtitle: string;
     icon: React.ComponentType<{ className?: string }>;
     action: () => void;
-    category: "Navigation" | "Actions" | "External";
+    category: "Navigation" | "Actions" | "Seasonal" | "External";
 }
 
 export default function CommandPalette() {
@@ -74,6 +77,11 @@ export default function CommandPalette() {
     const openResume = () => {
         setIsOpen(false);
         window.dispatchEvent(new Event("open-resume-modal"));
+    };
+
+    const applyFestive = (mode: FestiveMode) => {
+        setFestiveMode(mode);
+        setIsOpen(false);
     };
 
     const commands: CommandItem[] = [
@@ -177,6 +185,62 @@ export default function CommandPalette() {
             icon: copied ? FaCheck : FaCopy,
             action: copyEmail,
             category: "Actions",
+        },
+        {
+            id: "festive-auto",
+            title: "Seasonal Theme: Auto-Detect",
+            subtitle: "Automatically matches Holidays, CNY, Mid-Autumn, Sakura & Autumn",
+            icon: FaMagic,
+            action: () => applyFestive("auto"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-cny",
+            title: `Theme: ${FESTIVE_THEMES.cny.name}`,
+            subtitle: "Crimson & gold lantern embers with 农历新年 greeting",
+            icon: FaSnowflake,
+            action: () => applyFestive("cny"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-mid-autumn",
+            title: `Theme: ${FESTIVE_THEMES["mid-autumn"].name}`,
+            subtitle: "Golden moonlight glow & floating lanterns (中秋节)",
+            icon: FaSnowflake,
+            action: () => applyFestive("mid-autumn"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-holiday",
+            title: `Theme: ${FESTIVE_THEMES.holiday.name}`,
+            subtitle: "Gentle winter snowfall & icy aurora glow",
+            icon: FaSnowflake,
+            action: () => applyFestive("holiday"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-sakura",
+            title: `Theme: ${FESTIVE_THEMES.sakura.name}`,
+            subtitle: "Soft High Park cherry blossom petals & sakura glow",
+            icon: FaSnowflake,
+            action: () => applyFestive("sakura"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-autumn",
+            title: `Theme: ${FESTIVE_THEMES.autumn.name}`,
+            subtitle: "Crisp October maple glow & falling leaves",
+            icon: FaSnowflake,
+            action: () => applyFestive("autumn"),
+            category: "Seasonal",
+        },
+        {
+            id: "festive-off",
+            title: "Disable Festive Effects",
+            subtitle: "Pure minimal glass without seasonal particles",
+            icon: FaSnowflake,
+            action: () => applyFestive("none"),
+            category: "Seasonal",
         },
         {
             id: "github",

@@ -61,14 +61,15 @@ const projects: ProjectItem[] = [
     },
     {
         number: "05",
-        title: "FocusAI (Legacy v1)",
-        category: "AI Experiments",
+        title: "FocusAI",
+        category: "AI & Productivity",
         description:
-            "The initial prototype iteration exploring anti-procrastination timers and cloud-synced course calendars.",
-        image: "/focusai-old.svg",
-        technologies: ["Next.js", "Supabase", "SQL"],
-        link: "https://github.com/SussyBungus",
+            "An intelligent productivity assistant engineered to break coursework into adaptive study milestones and Pomodoro workflows.",
+        image: "/focusai.png",
+        technologies: ["Next.js", "Supabase", "OpenAI API"],
+        link: "https://focusai-gray.vercel.app",
         isExternal: true,
+        caseStudySlug: "focusai",
     },
     {
         number: "06",

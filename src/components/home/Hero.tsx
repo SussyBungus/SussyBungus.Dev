@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "motion/react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import TorontoClock from "@/components/home/TorontoClock";
+import { useFestiveTheme } from "@/components/FestiveOverlay";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -47,7 +48,7 @@ const viewfinderFrames = [
 
 const proofBadges = [
     { emoji: "🥉", text: "DIY4Youth Hackathon Bronze" },
-    { emoji: "🎓", text: "Honour Roll (Gr 9 & 10)" },
+    { emoji: "🎓", text: "Honour Roll & 4 AP Exams" },
     { emoji: "🏅", text: "6-Sport Varsity Athlete" },
 ];
 
@@ -59,6 +60,7 @@ export default function Hero() {
     const [shutterCount, setShutterCount] = useState(1);
     const [frameIndex, setFrameIndex] = useState(0);
     const [snapshotToast, setSnapshotToast] = useState<string | null>(null);
+    const { theme: festiveTheme } = useFestiveTheme();
 
     const activeFrame = viewfinderFrames[frameIndex];
 
@@ -201,6 +203,14 @@ export default function Hero() {
                         <span className="text-[11px] text-neutral-500 dark:text-neutral-400">
                             <TorontoClock />
                         </span>
+                        {festiveTheme.id !== "none" && (
+                            <>
+                                <span className="text-neutral-300 dark:text-neutral-600">|</span>
+                                <span className="text-[11px] font-medium text-neutral-700 dark:text-neutral-200">
+                                    {festiveTheme.badgeLabel}
+                                </span>
+                            </>
+                        )}
                     </motion.div>
 
                     <motion.p

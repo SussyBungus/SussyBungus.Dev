@@ -34,9 +34,92 @@ export interface ProjectCaseStudy {
 }
 
 export const projectsData: Record<string, ProjectCaseStudy> = {
+    "monkey-devs": {
+        slug: "monkey-devs",
+        number: "01",
+        title: "Monkey Devs",
+        category: "Web Studio & Engineering",
+        tagline: "Developer collective & creative studio crafting high-craft web applications, modern sites, and digital products.",
+        status: "Live Production",
+        year: "2025 — Present",
+        image: "/monkeydevs.svg",
+        demoUrl: "http://monkeydevs.com/",
+        githubUrl: "https://github.com/SussyBungus",
+        overview:
+            "Monkey Devs is our flagship software and creative development collective focused on building fast, visually refined, and functional web experiences. From custom full-stack platforms and interactive UI systems to rapid digital prototyping, Monkey Devs bridges clean product engineering with modern design craft.",
+        problem: {
+            headline: "Small teams and creators often struggle to balance custom visual polish with scalable engineering.",
+            details: [
+                "Generic website builders feel templated and bottleneck custom interactivity or API integrations.",
+                "Slow, bloated front-end bundles hurt mobile load times and user retention.",
+                "Connecting modern design systems directly to production full-stack backends often creates handoff friction.",
+            ],
+        },
+        solution: {
+            headline: "End-to-end modern Next.js studio pipeline combining glass UI systems with clean backend architecture.",
+            details: [
+                "Custom React & Next.js architecture engineered for sub-second page transitions and SEO.",
+                "Reusable motion & glassmorphism component primitives tuned for 60fps mobile and desktop rendering.",
+                "Rapid deployment workflows pairing serverless APIs, edge caching, and Supabase backends.",
+            ],
+        },
+        architecture: {
+            headline: "Modular Full-Stack Web Architecture & Edge Delivery",
+            description:
+                "Designed around a unified Next.js App Router core, composable UI tokens, and globally distributed edge hosting for instant responsiveness.",
+            flow: [
+                {
+                    step: "01",
+                    title: "Design System & Prototyping",
+                    desc: "Component-driven tokens in Tailwind CSS v4 with responsive glass and dark-mode parity.",
+                },
+                {
+                    step: "02",
+                    title: "Frontend Core (Next.js + React)",
+                    desc: "Static and dynamic server-rendered routes paired with smooth GSAP and Motion animations.",
+                },
+                {
+                    step: "03",
+                    title: "API & Data Layer",
+                    desc: "Type-safe TypeScript endpoints backed by Supabase PostgreSQL and serverless functions.",
+                },
+                {
+                    step: "04",
+                    title: "Edge Deployment (monkeydevs.com)",
+                    desc: "Automated CI/CD builds delivering cached assets and responsive pages globally.",
+                },
+            ],
+        },
+        technologies: [
+            { name: "Next.js", role: "App Router, static optimization, and full-stack routing" },
+            { name: "TypeScript", role: "Strict end-to-end type safety across UI and APIs" },
+            { name: "Tailwind CSS", role: "Modular styling tokens and responsive layouts" },
+            { name: "GSAP & Motion", role: "Smooth scroll choreography and micro-interactions" },
+            { name: "Supabase", role: "PostgreSQL database, auth, and cloud persistence" },
+        ],
+        challenges: [
+            {
+                title: "Balancing Rich Motion Effects with Mobile Performance",
+                description:
+                    "Complex blur layers and scroll-linked animations can degrade frame rates on lower-powered mobile devices.",
+                resolution:
+                    "Standardized GPU-composited transforms (`translateZ(0)`), reduced-motion fallbacks, and lightweight vector graphics for instant paint times.",
+            },
+        ],
+        learnings: [
+            "Shipping cohesive studio work requires aligning visual craft, performance budgets, and clear client communication.",
+            "Reusable component primitives speed up project iteration without sacrificing custom personality.",
+            "Strong typography and micro-interactions elevate perceived product quality immediately.",
+        ],
+        metrics: [
+            { label: "Live Domain", value: "monkeydevs.com" },
+            { label: "Core Stack", value: "Next.js + TS" },
+            { label: "Focus", value: "Web & Product Dev" },
+        ],
+    },
     focusai: {
         slug: "focusai",
-        number: "01",
+        number: "05",
         title: "FocusAI",
         category: "AI & Productivity",
         tagline: "Intelligent study companion that deconstructs complex coursework into adaptive, bite-sized milestones.",
