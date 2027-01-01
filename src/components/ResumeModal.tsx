@@ -45,24 +45,29 @@ SUMMARY
 High school software developer and creative builder specializing in Next.js, TypeScript, Python, and AI applications. Proven track record building functional web tools, hackathon award-winning platforms, and high-performance digital experiences.
 
 EDUCATION & AP EXAMINATIONS
-Sir John A. Macdonald Collegiate Institute — Toronto, ON | 2024 – Present
+Sir John A. Macdonald Collegiate Institute — Toronto, ON | Grade 11 | 2024 – Present
 • Grade 9 & Grade 10 Honour Roll (80%+ academic average)
-• AP Computer Science Principles: 5/5
-• AP Calculus AB: 4/5 | AP Psychology: 4/5 | AP Statistics: 4/5
+• AP Computer Science Principles: 5/5 | AP Calculus AB: 4/5 | AP Psychology: 4/5 | AP Statistics: 4/5
+• Languages: English, Mandarin
+
+LEADERSHIP & EXTRACURRICULARS
+• Monkey Devs (http://monkeydevs.com/): Co-Founder & Full-Stack Web Developer
+• Student Activity Council (SAC): Grade 11 Executive & Grade 9 Representative
+• Coding Club: Vice President (Grade 10) | MCF: Executive | Math Club: Member
+• Mac Reps (Member & Former Executive) | DECA Competitor
+
+CONTESTS & HACKATHONS
+• DIY4Youth Hackathon: Bronze Medal (Study Smart AI)
+• IgnitionHacks: Hackathon Competitor
+• Waterloo CEMC Contests: Pascal, Cayley & Canadian Computing Competition (CCC)
 
 TECHNICAL SKILLS
 • Languages: TypeScript, JavaScript, Python, HTML5, CSS3, SQL
 • Frameworks & Tools: Next.js 16, React 19, Tailwind CSS v4, FastAPI, GSAP, Framer Motion, Supabase
 • Creative & Productivity: Git, GitHub, Adobe Lightroom, Canon EOS R50 Photography, Figma
 
-PROJECTS & HACKATHONS
-• Monkey Devs (http://monkeydevs.com/): Web engineering studio crafting custom Next.js applications and design systems.
-• FocusAI: AI study and task scheduling platform with adaptive milestones and Pomodoro workflows.
-• Study Smart AI: Bronze Medal @ DIY4Youth Hackathon 2023. Algorithmic spaced-repetition exam planner built with Python and FastAPI.
-• SussyBungus.Dev: Modern glassmorphic portfolio engineered with Next.js 16, custom audio synthesis, and GSAP.
-
-ATHLETICS & LEADERSHIP
-High School Athletics: Badminton (Singles & Doubles), Volleyball (Libero & Left Side), Ice Hockey (Winger / Forward), Track & Field (Sprinter & Mid-Distance), Cross Country (5K), Tennis (Singles & Doubles).`;
+ATHLETICS
+• High School Varsity Sports: Badminton (Singles & Doubles), Volleyball (Libero & Left Side), Ice Hockey (Winger / Forward), Track & Field (Sprinter & Mid-Distance), Cross Country (5K), Tennis (Singles & Doubles).`;
 
         navigator.clipboard.writeText(resumeText);
         setCopied(true);
@@ -181,7 +186,7 @@ High School Athletics: Badminton (Singles & Doubles), Volleyball (Libero & Left 
                                             <span className="font-mono text-neutral-400">2024 — Present</span>
                                         </div>
                                         <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-                                            Toronto, ON &bull; High School Diploma Program
+                                            Toronto, ON &bull; Grade 11 &bull; English &amp; Mandarin
                                         </p>
                                         <div className="mt-2.5 flex flex-wrap gap-1.5">
                                             <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
@@ -194,11 +199,11 @@ High School Athletics: Badminton (Singles & Doubles), Volleyball (Libero & Left 
                                     </div>
                                 </div>
 
-                                {/* Awards, APs & Hackathons */}
+                                {/* Awards, APs & Contests */}
                                 <div className="space-y-3">
                                     <div className="flex items-center gap-2 text-neutral-900 dark:text-white">
                                         <FaTrophy className="text-amber-500" />
-                                        <h3 className="font-bold tracking-tight">Honors &amp; AP Exams</h3>
+                                        <h3 className="font-bold tracking-tight">Honors, APs &amp; Contests</h3>
                                     </div>
                                     <div className="space-y-2.5 rounded-2xl border border-black/5 bg-white/50 p-4 shadow-2xs dark:border-white/5 dark:bg-white/[0.03]">
                                         <div>
@@ -228,15 +233,40 @@ High School Athletics: Badminton (Singles & Doubles), Volleyball (Libero & Left 
                                         <div className="border-t border-black/5 pt-2.5 dark:border-white/5">
                                             <div className="flex items-center justify-between text-xs">
                                                 <span className="font-semibold text-neutral-900 dark:text-white">
-                                                    DIY4Youth Hackathon — Bronze Medal
+                                                    Hackathons &amp; Waterloo CEMC
                                                 </span>
-                                                <span className="font-mono text-neutral-400">2023</span>
+                                                <span className="font-mono text-neutral-400">2023–Present</span>
                                             </div>
                                             <p className="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
-                                                Study Smart AI &bull; Lead studio at Monkey Devs (monkeydevs.com).
+                                                DIY4Youth Bronze, IgnitionHacks &bull; CEMC Pascal, Cayley &amp; CCC.
                                             </p>
                                         </div>
                                     </div>
+                                </div>
+                            </div>
+
+                            {/* Leadership & Extracurriculars */}
+                            <div className="space-y-3">
+                                <div className="flex items-center gap-2 text-neutral-900 dark:text-white">
+                                    <FaGraduationCap className="text-indigo-500" />
+                                    <h3 className="font-bold tracking-tight">Leadership &amp; Extracurriculars</h3>
+                                </div>
+                                <div className="flex flex-wrap gap-2 rounded-2xl border border-black/5 bg-white/50 p-4 dark:border-white/5 dark:bg-white/[0.03]">
+                                    {[
+                                        "🐒 Monkey Devs (Co-Founder)",
+                                        "🏛️ SAC (Gr 11 Exec & Gr 9 Rep)",
+                                        "💻 Coding Club VP (Gr 10)",
+                                        "🧮 MCF Exec & Math Club",
+                                        "📣 Mac Reps (Former Exec)",
+                                        "💼 DECA Competitor",
+                                    ].map((role) => (
+                                        <span
+                                            key={role}
+                                            className="glass-pill rounded-full px-3 py-1 text-xs font-medium text-neutral-800 dark:text-neutral-200"
+                                        >
+                                            {role}
+                                        </span>
+                                    ))}
                                 </div>
                             </div>
 
